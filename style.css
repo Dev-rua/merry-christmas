@@ -1,0 +1,26 @@
+#btnStart {
+  pointer-events: auto;
+  cursor: pointer;
+  width: 120px;
+  margin: 0 auto;
+  animation: giftPulse 1.6s infinite;
+}
+
+#btnStart img {
+  width: 100px;
+  display: block;
+  margin: 0 auto;
+}
+
+.gift-text {
+  margin-top: 6px;
+  color: #ffd700;
+  font-weight: bold;
+  text-shadow: 0 0 10px #ffd700;
+}
+
+@keyframes giftPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
